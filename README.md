@@ -30,7 +30,8 @@
 
 ### 🏆 Featured Projects
 
-- **✈🗺️ Dashboard to track event participants.
+- **🎟️🗺️ Event Participants Dashboard:**  
+  Dashboard to track event participants.  
   Source and documentation on GitHub: https://github.com/pedroGEOGIScoding/DashboardFest2Fun
 
 - **🚗 Rental Car WebApp:**  
@@ -39,7 +40,7 @@
 
 - **✈️ Plane Management & Visualization:**  
   App for managing flights with real-time visualization using Leaflet and advanced mapping tools.
-  Click here to see the app alive deployed in GitHub Actions: https://pedrogeogiscoding.github.io/Flight_Tracker_PedroGeoGISdev/
+  Flight positions come from the AirLabs API. See the live app on GitHub Pages: https://pedrogeogiscoding.github.io/Flight_Tracker_PedroGeoGISdev/
 
 > Explore more in my [pinned repositories](https://github.com/pedroGEOGIScoding?tab=repositories)!
 
@@ -61,7 +62,6 @@
 - **Consistent Contributor:** Maintained steady contribution streaks—demonstrating commitment and reliability.
 - **Team Player:** Active in code reviews and collaborative projects, fostering a positive development culture.
 - **Versatile Developer:** Comfortable across the stack, from backend APIs to interactive map visualizations.
-- **Community Impact:** Several repos with high stars and forks, reflecting community engagement.
 
 ---
 
@@ -75,9 +75,9 @@
 
 ### 🌐 Let’s Connect!
 
-- **LinkedIn:** [https://www.linkedin.com/in/pedromartinezduran/](#)
-- **Portfolio:** [https://pedrogeogisdev.com/](#)
-- **Email:** [pedromartinezduran@gmail.com](mailto:your.email@example.com)
+- **LinkedIn:** [https://www.linkedin.com/in/pedromartinezduran/](https://www.linkedin.com/in/pedromartinezduran/)
+- **Portfolio:** [https://pedrogeogisdev.com/](https://pedrogeogisdev.com/)
+- **Email:** [pedromartinezduran@gmail.com](mailto:pedromartinezduran@gmail.com)
 
 ---
 
