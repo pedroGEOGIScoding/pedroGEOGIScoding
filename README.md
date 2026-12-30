@@ -31,11 +31,11 @@
 ### 🏆 Featured Projects
 
 - **✈🗺️ Dashboard to track event participants.
-  Click here to see the app alive deployed in Railway.com: https://dashboardfest2fun-production.up.railway.app/
+  Source and documentation on GitHub: https://github.com/pedroGEOGIScoding/DashboardFest2Fun
 
 - **🚗 Rental Car WebApp:**  
   Full-featured CRUD application for client and service management, streamlining rental operations.
-  Click here to see the app alive deployed in Railway.com: https://rentingcar-production.up.railway.app/
+  Source code on GitHub: https://github.com/pedroGEOGIScoding/World-Rental-Car
 
 - **✈️ Plane Management & Visualization:**  
   App for managing flights with real-time visualization using Leaflet and advanced mapping tools.
